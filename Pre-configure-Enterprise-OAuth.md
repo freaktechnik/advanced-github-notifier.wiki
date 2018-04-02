@@ -7,6 +7,9 @@ See https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Nativ
 
 ```json
 {
+  "name": "{8d4b86c5-64bf-4780-b029-0112386735ab}",
+  "description": "Pre-configures an enterprise instance for login in Advanced Github Notifier",
+  "type": "storage",
   "data": {
     "enterprise": {
       "clientID": "Your client ID",
